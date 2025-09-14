@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "752246406207",
+    "project_id": "noticias-m4",
+    "storage_bucket": "noticias-m4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752246406207:android:c287a618ce189f8ad5cc8a",
+        "android_client_info": {
+          "package_name": "io.ionic.starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2Tf1pAAfV1uavJR-YxfaO6oBfEdOWDA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
